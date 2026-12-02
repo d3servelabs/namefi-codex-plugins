@@ -34,6 +34,12 @@ The MCP server provides domain availability and pricing, registration and order 
 
 The [Claude Code plugin](https://github.com/d3servelabs/namefi-claude-plugins) uses the same hosted Namefi MCP server with platform-specific packaging.
 
+## Support and policies
+
+- [Support](https://namefi.io/agent-plugin-support)
+- [Terms of Service](https://namefi.io/tos)
+- [Privacy Policy](https://namefi.io/privacy)
+
 ## License
 
 MIT
